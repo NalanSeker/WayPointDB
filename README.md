@@ -101,7 +101,6 @@ python waypointdb.py booking list 1
 ```
 
 Confirm a booking:
-
 ```bash
 python waypointdb.py booking confirm 2
 ```
