@@ -4,6 +4,6 @@
 **GitHub Username:** elifsubasibuyuk
 
 ## Contributions
-- Prepared the Product Requirements Document (PRD).
-- Defined the project requirements and scope.
-- Documented the expected system features and database requirements.
+- Prepared and organized the project README file.
+- Documented the project overview, setup instructions, and usage details.
+- Structured the repository documentation for clarity and readability.
